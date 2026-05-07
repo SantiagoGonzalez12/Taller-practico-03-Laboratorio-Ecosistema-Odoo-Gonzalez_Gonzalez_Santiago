@@ -14,3 +14,17 @@ Para ello he modificado la plantilla XML original utilizando el motor de plantil
 
 Primero, al tener el Modo Desarrollador activo, fui a _Ajustes > Técnico > Interfaz de Usuario > Vistas (Views)_. 
 Despues, en la caja de búsqueda, filtré por Clave (Key) y busqué _sale.report_saleorder_document_. ![busquedaClave](imagenes\busquedaClave.png)
+
+He añadido el código para cambiar la factura justo antes de _<div class="page">_
+```
+  <div class="row mt32 mb32" id="legal_warning">
+    <div class="col-12">
+        <p style="color: red; font-weight: bold; border-top: 1px solid black; padding-top: 10px;">
+            Atención: Este documento vinculante está sujeto a las condiciones generales de venta de DAM/DAW S.L. (CIF: B-12345678).
+        </p>
+        <p class="text-muted" style="font-size: 10px; text-align: justify;">
+            Protección de datos: En cumplimiento de la Ley Orgánica 3/2018 y el RGPD europeo, le informamos que sus datos serán tratados de forma estrictamente confidencial. Puede ejercer sus derechos ARCO dirigiéndose a nuestro DPO.
+        </p>
+    </div>
+  </div>
+```
